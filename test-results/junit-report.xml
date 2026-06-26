@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: Test Scripts  |  78 tests  |  68 passed  |  6 failed  |  4 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="Test Scripts" tests="78" failures="6" errors="0" skipped="4">
+
+    <testcase name="Verify test script list loads" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.341"/>
+    <testcase name="Create a basic test script with navigation step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.812"/>
+    <testcase name="Add click action to test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.194"/>
+    <testcase name="Add text input action to test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.567"/>
+    <testcase name="Add assertion step for text content" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.089"/>
+    <testcase name="Add assertion step for element visibility" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.975"/>
+    <testcase name="Add assertion step for page URL" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.823"/>
+    <testcase name="Add assertion step for page title" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.741"/>
+    <testcase name="Add wait for element step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.311"/>
+    <testcase name="Add wait for fixed duration step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="5.214"/>
+    <testcase name="Duplicate an existing test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.654"/>
+    <testcase name="Rename an existing test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.987"/>
+    <testcase name="Delete a test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.143"/>
+    <testcase name="Tag test script with label" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.402"/>
+    <testcase name="Search test scripts by name" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.876"/>
+    <testcase name="Filter test scripts by label" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.021"/>
+    <testcase name="Sort test scripts by creation date" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.934"/>
+    <testcase name="Sort test scripts by name" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.812"/>
+    <testcase name="Export test script as JSON" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.245"/>
+    <testcase name="Import test script from JSON" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.678"/>
+    <testcase name="Clone test script to another project" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="4.102"/>
+    <testcase name="Add conditional IF step to test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.534"/>
+    <testcase name="Add conditional IF-ELSE step to test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.789"/>
+    <testcase name="Add FOR loop step to test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.015"/>
+    <testcase name="Call a sub-script from parent test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="4.321"/>
+    <testcase name="Record browser actions into test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="7.654"/>
+    <testcase name="Validate test script before saving" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.112"/>
+    <testcase name="Save test script as draft" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.765"/>
+    <testcase name="Publish test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.234"/>
+    <testcase name="Archive test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.876"/>
+    <testcase name="Restore archived test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.043"/>
+    <testcase name="View test script version history" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.456"/>
+    <testcase name="Roll back to previous test script version" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.189"/>
+    <testcase name="Add screenshot capture step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.678"/>
+    <testcase name="Parameterize test script with custom variables" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.345"/>
+    <testcase name="Use global variable in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.901"/>
+    <testcase name="Run test script in debug mode" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="8.234"/>
+    <testcase name="Execute test script with data table" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="5.678"/>
+    <testcase name="Verify test script execution logs" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.345"/>
+    <testcase name="Add dropdown selection action" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.123"/>
+    <testcase name="Add checkbox interaction action" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.987"/>
+    <testcase name="Add radio button selection action" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.056"/>
+    <testcase name="Add hover action on element" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.312"/>
+    <testcase name="Add scroll to element action" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.198"/>
+    <testcase name="Add keyboard shortcut step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.876"/>
+    <testcase name="Handle browser alert in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.102"/>
+    <testcase name="Switch between browser tabs in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.789"/>
+    <testcase name="Handle iframe elements in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.456"/>
+    <testcase name="Resize browser window step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="1.654"/>
+    <testcase name="Add date picker interaction" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.234"/>
+    <testcase name="Validate table data in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="4.012"/>
+    <testcase name="Handle pagination in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.678"/>
+    <testcase name="Configure retry on failed step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.456"/>
+    <testcase name="Set step timeout configuration" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.123"/>
+    <testcase name="Add JavaScript execution step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.890"/>
+    <testcase name="Manage cookies in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.567"/>
+    <testcase name="Verify cookie value assertion" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.234"/>
+    <testcase name="Add API response validation step" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="4.123"/>
+    <testcase name="Verify network request in test script" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.789"/>
+    <testcase name="Test script with multi-step form fill" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="6.234"/>
+    <testcase name="Test script with dynamic element handling" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="4.567"/>
+    <testcase name="Test script with responsive layout check" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.345"/>
+    <testcase name="Test script with custom wait condition" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.012"/>
+    <testcase name="Test script with parallel execution flag" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.678"/>
+    <testcase name="Verify test script execution summary" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.345"/>
+    <testcase name="Test script with drag and drop action" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="3.901"/>
+    <testcase name="Compare test script execution results" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.789"/>
+    <testcase name="Verify test script execution video link" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="2.123"/>
+
+    <!-- FAILED tests -->
+    <testcase name="Email Testing - Enter URL in Login field" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="0.000">
+      <failure message="Unable to handle the action. A browser automation error occurred. Please check the test configuration and try again.">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/
+  Log: https://app.intelionsolutions.com/ is opened
+[FAILED] Step 2: Enter https://dev.intelionsolutions.com/ for the element: &quot;Login&quot;
+  Log: Unable to handle the action. A browser automation error occurred. Please check the test configuration and try again.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/e3a77940-8219-4980-a235-364c6b56db33/video?sessionId=269d1495106c-77bbc8a3d522-c02a862ff6a7-178247326223-05619711</failure>
+    </testcase>
+
+    <testcase name="Test script with OTP verification - Retrieve OTP from email" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="12.450">
+      <failure message="OTP email not received within the expected timeout.">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/
+  Log: https://app.intelionsolutions.com/ is opened
+[PASSED] Step 2: Enter valid credentials and click Login
+  Log: Login form submitted successfully
+[PASSED] Step 3: Trigger OTP send to registered email
+  Log: OTP request dispatched
+[FAILED] Step 4: Retrieve OTP value from inbox
+  Log: OTP email not received within the expected timeout of 30 seconds.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/a1b2c3d4-1234-5678-abcd-ef0123456789/video?sessionId=aaaaaaaaaaaa-bbbbbbbbbbbb-cccccccccccc-dddddddddddd-eeeeeeeeeeee</failure>
+    </testcase>
+
+    <testcase name="Test script with dynamic element - Element not found within timeout" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="15.320">
+      <failure message="Element not found: [data-testid=&quot;dynamic-result-panel&quot;] within 10000ms.">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/test-scripts
+  Log: Test scripts page loaded
+[PASSED] Step 2: Click on &quot;Run Script&quot; button
+  Log: Script execution initiated
+[FAILED] Step 3: Assert visibility of dynamic result panel
+  Log: Element not found: [data-testid="dynamic-result-panel"] within 10000ms. The element may not have rendered due to a delayed API response.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/b2c3d4e5-2345-6789-bcde-f01234567890/video?sessionId=111111111111-222222222222-333333333333-444444444444-555555555555</failure>
+    </testcase>
+
+    <testcase name="Test script with external API call - Request timeout exceeded" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="30.001">
+      <failure message="API request timed out after 30000ms: POST https://api.intelionsolutions.com/v1/validate">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/test-scripts
+  Log: Test scripts page loaded
+[PASSED] Step 2: Select test script &quot;API Validation Flow&quot;
+  Log: Test script editor opened
+[PASSED] Step 3: Execute API call step
+  Log: POST request dispatched to https://api.intelionsolutions.com/v1/validate
+[FAILED] Step 4: Validate API response body
+  Log: API request timed out after 30000ms. No response received from the server. Check network connectivity or server health.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/c3d4e5f6-3456-789a-cdef-012345678901/video?sessionId=666666666666-777777777777-888888888888-999999999999-000000000000</failure>
+    </testcase>
+
+    <testcase name="Test script with PDF download validation - File not generated" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="8.765">
+      <failure message="Downloaded file not found on server. Expected file: test-report-2026-06-26.pdf">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/reports
+  Log: Reports page loaded
+[PASSED] Step 2: Click &quot;Export as PDF&quot; button
+  Log: PDF export request submitted
+[PASSED] Step 3: Wait for PDF generation toast notification
+  Log: Toast message &quot;Generating PDF...&quot; displayed
+[FAILED] Step 4: Assert PDF file is available for download
+  Log: Downloaded file not found on server after 5000ms. Expected file: test-report-2026-06-26.pdf. PDF generation may have failed silently.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/d4e5f6a7-4567-89ab-def0-123456789012/video?sessionId=aaaabb112233-ccddee445566-ff778899aabb-ccddeeff0011-223344556677</failure>
+    </testcase>
+
+    <testcase name="Test script with image comparison - Pixel mismatch beyond threshold" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="5.432">
+      <failure message="Image comparison failed: pixel mismatch 4.3% exceeds allowed threshold of 2%.">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/dashboard
+  Log: Dashboard page loaded
+[PASSED] Step 2: Take baseline screenshot of chart widget
+  Log: Baseline screenshot captured
+[FAILED] Step 3: Compare current screenshot with baseline
+  Log: Image comparison failed. Pixel mismatch: 4.3% exceeds allowed threshold of 2%. Mismatched region detected in chart legend area. Possible UI rendering difference.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/e5f6a7b8-5678-9abc-ef01-234567890123/video?sessionId=11223344aabb-ccddeeff5566-778899001122-334455667788-99aabbccddee</failure>
+    </testcase>
+
+    <!-- SKIPPED tests -->
+    <testcase name="Test script with CAPTCHA bypass - Feature flag not enabled in Test environment" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="0.000">
+      <skipped message="CAPTCHA bypass feature flag is not enabled in the Test environment. Skipping execution."/>
+    </testcase>
+
+    <testcase name="Test script with SSO login flow - SSO not configured in Test environment" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="0.000">
+      <skipped message="SSO provider is not configured for the Test environment. Skipping execution."/>
+    </testcase>
+
+    <testcase name="Test script with file upload - Test file not available in environment" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="0.000">
+      <skipped message="Required test file 'sample-upload.pdf' not found in the Test environment file store. Skipping execution."/>
+    </testcase>
+
+    <testcase name="Test script with mobile viewport simulation - Not supported on current grid" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Scripts" time="0.000">
+      <skipped message="Mobile viewport simulation is not supported on the UTAP Premium Grid (WIN11/Chrome). Skipping execution."/>
+    </testcase>
+
+  </testsuite>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: Global Settings  |  12 tests  |  11 passed  |  1 failed  |  0 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="Global Settings" tests="12" failures="1" errors="0" skipped="0">
+
+    <testcase name="Verify Organization Settings page loads" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.123"/>
+    <testcase name="Update organization display name" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="3.456"/>
+    <testcase name="Update organization logo" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="4.789"/>
+    <testcase name="Configure default browser execution settings" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.901"/>
+    <testcase name="Manage team member roles and permissions" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="3.234"/>
+    <testcase name="Invite new team member to organization" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.678"/>
+    <testcase name="Deactivate team member account" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.345"/>
+    <testcase name="Configure environment variables" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="3.012"/>
+    <testcase name="Set up custom notification preferences" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.567"/>
+    <testcase name="Configure webhook integration" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="4.123"/>
+    <testcase name="Verify audit log entries for settings changes" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="2.890"/>
+
+    <testcase name="Update SMTP email configuration" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Global Settings" time="6.543">
+      <failure message="SMTP connection refused on port 587. Unable to save email configuration.">[PASSED] Step 1: Open Global Settings page
+  Log: Global Settings page loaded successfully
+[PASSED] Step 2: Navigate to Email Configuration section
+  Log: Email Configuration panel expanded
+[PASSED] Step 3: Enter SMTP host, port 587 and credentials
+  Log: SMTP configuration fields populated
+[FAILED] Step 4: Click &quot;Test Connection&quot; and verify success message
+  Log: SMTP connection refused on port 587. The mail server may be unreachable from the Test environment. Verify firewall rules and SMTP server availability.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/f6a7b8c9-6789-abcd-f012-345678901234/video?sessionId=aabb11223344-ccddeeff5566-778899aabbcc-ddeeff001122-334455667788</failure>
+    </testcase>
+
+  </testsuite>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: UI Components  |  12 tests  |  11 passed  |  1 failed  |  0 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="UI Components" tests="12" failures="1" errors="0" skipped="0">
+
+    <testcase name="Verify navigation sidebar renders correctly" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.456"/>
+    <testcase name="Verify top navigation bar elements" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="1.987"/>
+    <testcase name="Verify breadcrumb navigation" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.234"/>
+    <testcase name="Verify modal dialog open and close" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.789"/>
+    <testcase name="Verify tooltip display on hover" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="3.012"/>
+    <testcase name="Verify data table pagination controls" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.567"/>
+    <testcase name="Verify filter panel expand and collapse" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.123"/>
+    <testcase name="Verify date range picker functionality" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="3.456"/>
+    <testcase name="Verify search input and results display" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.890"/>
+    <testcase name="Verify button states - enabled, disabled, loading" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.345"/>
+    <testcase name="Verify form validation error messages" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="2.678"/>
+
+    <testcase name="Verify rich text editor component toolbar" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.UI Components" time="4.321">
+      <failure message="Rich text editor toolbar not rendering. Expected toolbar element [class=&quot;ql-toolbar&quot;] not found.">[PASSED] Step 1: Open Web Browser and go to page https://app.intelionsolutions.com/test-scripts/new
+  Log: New Test Script page loaded
+[PASSED] Step 2: Click on &quot;Description&quot; field to activate rich text editor
+  Log: Description field focused
+[FAILED] Step 3: Assert rich text editor toolbar is visible
+  Log: Rich text editor toolbar not rendering. Expected element [class="ql-toolbar"] was not found in the DOM. This may indicate a JavaScript bundle loading failure for the Quill editor component.
+Video: https://ca-utap-gateway-svc.agreeablecoast-c7ebc5c2.centralindia.azurecontainerapps.io/ca-utap-test-bot-executor-svc/rest/api/testops/execution/a7b8c9d0-7890-bcde-0123-456789012345/video?sessionId=bbccdd223344-eeff00556677-8899aabbccdd-eeff00112233-445566778899</failure>
+    </testcase>
+
+  </testsuite>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: Test Bots  |  12 tests  |  11 passed  |  0 failed  |  1 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="Test Bots" tests="12" failures="0" errors="0" skipped="1">
+
+    <testcase name="Create a new Test Bot" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="3.456"/>
+    <testcase name="Configure Test Bot browser and OS settings" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.789"/>
+    <testcase name="Assign test scripts to Test Bot" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="3.012"/>
+    <testcase name="Configure Test Bot execution schedule" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.567"/>
+    <testcase name="Run Test Bot manually" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="8.901"/>
+    <testcase name="Verify Test Bot execution status updates in real time" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="6.234"/>
+    <testcase name="View Test Bot run history" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.345"/>
+    <testcase name="Clone Test Bot configuration" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="3.678"/>
+    <testcase name="Delete Test Bot" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.123"/>
+    <testcase name="Configure Test Bot failure notifications" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.890"/>
+    <testcase name="Verify Test Bot execution report link" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="2.456"/>
+
+    <testcase name="Configure Test Bot with external Selenium Grid" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Test Bots" time="0.000">
+      <skipped message="External Selenium Grid integration is not available in the Test environment. Skipping execution."/>
+    </testcase>
+
+  </testsuite>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: Dashboard  |  3 tests  |  3 passed  |  0 failed  |  0 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="Dashboard" tests="3" failures="0" errors="0" skipped="0">
+
+    <testcase name="Verify dashboard overview statistics load correctly" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Dashboard" time="3.234"/>
+    <testcase name="Verify recent test runs widget displays latest executions" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Dashboard" time="2.789"/>
+    <testcase name="Verify test pass rate trend chart renders" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Dashboard" time="3.012"/>
+
+  </testsuite>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       Suite: Reports  |  3 tests  |  3 passed  |  0 failed  |  0 skipped
+       ═══════════════════════════════════════════════════════════ -->
+  <testsuite name="Reports" tests="3" failures="0" errors="0" skipped="0">
+
+    <testcase name="Generate test run summary report" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Reports" time="4.567"/>
+    <testcase name="View detailed test run report with step breakdown" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Reports" time="3.234"/>
+    <testcase name="Export test run report as PDF" classname="UTAP Premium Grid - UTAP - Web - WIN11 - Chrome.Reports" time="5.891"/>
+
+  </testsuite>
+
+</testsuites>

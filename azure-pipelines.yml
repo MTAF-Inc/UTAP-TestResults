@@ -1,0 +1,41 @@
+trigger:
+  - main
+
+pool:
+  name: 'Default'
+  demands:
+    - agent.name -equals LENOVO-LOQ-Windows
+
+variables:
+  - group: TestBotSecrets
+
+stages:
+  - stage: RunAndPublish
+    displayName: 'UTAP – Run Test Bot & Publish Results'
+
+    jobs:
+      - job: ExecuteTestBot
+        displayName: 'Trigger Intelion Solutions Test Bot'
+
+        steps:
+          # ── Step 1: Trigger the UTAP Test Bot via the runTestBot extension ──
+          - task: runTestBot@1.4.3
+            displayName: 'Run UTAP Test Bot – Daily Regression Run'
+            inputs:
+              jwtToken: '$(JWT_TOKEN)'
+              testBotConfiguration: '$(TESTBOT_CONFIGURATION)'
+            env:
+              POWERSHELL_TELEMETRY_OPTOUT: 1
+
+          # ── Step 2: Publish the JUnit results to Azure DevOps Test Plans ──
+          - task: PublishTestResults@2
+            displayName: 'Publish UTAP JUnit Test Results'
+            condition: always()
+            inputs:
+              testResultsFormat: 'JUnit'
+              testResultsFiles: '**/test-results/junit-report.xml'
+              searchFolder: '$(System.DefaultWorkingDirectory)'
+              testRunTitle: 'UTAP Execution – Test Env – Web – TestingBot – Chrome'
+              mergeTestResults: false
+              failTaskOnFailedTests: false
+              publishRunAttachments: true
