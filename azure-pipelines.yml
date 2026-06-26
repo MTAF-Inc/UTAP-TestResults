@@ -2,9 +2,7 @@ trigger:
   - main
 
 pool:
-  name: 'Default'
-  demands:
-    - agent.name -equals LENOVO-LOQ-Windows
+  vmImage: 'ubuntu-latest'
 
 variables:
   - group: TestBotSecrets
